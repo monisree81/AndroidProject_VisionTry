@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566716303144",
+    "project_id": "visiontry-6e22a",
+    "storage_bucket": "visiontry-6e22a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566716303144:android:75ca8b0af3878ae8a0b21d",
+        "android_client_info": {
+          "package_name": "com.example.visiontry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgAj9KpIs0vRtM_u-iE_upFBW9HRdKPEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

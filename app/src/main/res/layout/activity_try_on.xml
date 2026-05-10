@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#1A1A2E"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="← Back"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:backgroundTint="#2D2D4E"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="👓 Virtual Try-On"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <!-- Camera flip button -->
+        <Button
+            android:id="@+id/btnFlipCamera"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="🔄 Flip"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:backgroundTint="#2D2D4E"/>
+
+    </LinearLayout>
+
+    <!-- Product name hint -->
+    <TextView
+        android:id="@+id/tvProductHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trying: Classic Aviator"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:background="#CC1A1A2E"/>
+
+    <!-- Camera Preview + Glasses Overlay -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Camera Preview -->
+        <androidx.camera.view.PreviewView
+            android:id="@+id/cameraPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+        <!-- Face guide overlay (faint oval) -->
+        <ImageView
+            android:id="@+id/faceGuide"
+            android:layout_width="220dp"
+            android:layout_height="300dp"
+            android:layout_gravity="center"
+            android:src="@drawable/face_guide"
+            android:alpha="0.3"/>
+
+        <!-- Glasses Overlay — positioned over eye area -->
+        <ImageView
+            android:id="@+id/glassesOverlay"
+            android:layout_width="260dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="60dp"
+            android:src="@drawable/glasses_classic"/>
+
+        <!-- Instruction text on camera -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="8dp"
+            android:text="Position your face in the oval guide"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:background="#88000000"
+            android:padding="8dp"/>
+
+    </FrameLayout>
+
+    <!-- Glasses Style Selector -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1A1A2E"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Frame Style"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Frame Style Buttons -->
+        <!-- Frame Style Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnClassic"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:text="Classic"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#3F51B5"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnRound"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:text="Round"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2D2D4E"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnWayfarer"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:text="Wayfarer"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2D2D4E"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

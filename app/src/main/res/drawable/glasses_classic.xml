@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Left Lens -->
+    <item
+        android:left="20dp"
+        android:right="140dp"
+        android:top="10dp"
+        android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp"/>
+            <stroke android:width="6dp" android:color="#1A1A2E"/>
+            <solid android:color="#33000000"/>
+        </shape>
+    </item>
+
+    <!-- Right Lens -->
+    <item
+        android:left="140dp"
+        android:right="20dp"
+        android:top="10dp"
+        android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp"/>
+            <stroke android:width="6dp" android:color="#1A1A2E"/>
+            <solid android:color="#33000000"/>
+        </shape>
+    </item>
+
+    <!-- Bridge (middle connector) -->
+    <item
+        android:left="118dp"
+        android:right="118dp"
+        android:top="22dp"
+        android:bottom="22dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#1A1A2E"/>
+        </shape>
+    </item>
+
+</layer-list>
